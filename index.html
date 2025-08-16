@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Six Elements Deluxe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <h1>Six Elements Deluxe｜HP + マナ + 6属性 + 特殊効果</h1>
+    <div class="stats">
+      <div class="stat">
+        <div class="label">あなた</div>
+        <div class="hpbar" id="hpMeBar"><span id="hpMeVal">30</span></div>
+        <div class="manabar"><div id="manaMeFill"></div><span id="manaMeVal">1/10</span></div>
+        <div class="buffs" id="buffsMe"></div>
+      </div>
+      <div class="stat">
+        <div class="label">AI</div>
+        <div class="hpbar" id="hpAIBar"><span id="hpAIVal">30</span></div>
+        <div class="manabar"><div id="manaAIFill"></div><span id="manaAIVal">1/10</span></div>
+        <div class="buffs" id="buffsAI"></div>
+      </div>
+      <button id="reset" class="btn">リセット</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="row">
+    <div class="pile">
+      <div>あなたのデッキ</div>
+      <div id="deckCountMe" class="pileBox">--</div>
+    </div>
+    <div class="centerLog">
+      <div class="turn">ターン <b id="turn">1</b></div>
+      <div id="log" class="log"></div>
+    </div>
+    <div class="pile">
+      <div>AIデッキ</div>
+      <div id="deckCountAI" class="pileBox">--</div>
+    </div>
+  </section>
+
+  <section class="zone">
+    <h3>あなたの手札（クリックで即プレイ）</h3>
+    <div id="hand" class="hand"></div>
+    <div class="hint">各カードには<strong>コスト</strong>があり、毎ターン増える<strong>マナ</strong>から支払います。属性相性：火&gt;風&gt;土&gt;水&gt;火、光↔影。</div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <div>© Six Elements Deluxe prototype</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
